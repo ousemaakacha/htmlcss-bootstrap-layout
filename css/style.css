@@ -1,0 +1,19 @@
+.colonna {
+  padding: 20px;
+  color: white;
+}
+
+.colonna p {
+  margin: 0;
+}
+
+/* COLORS */
+
+.bg-light-gray {
+  background-color: lightgrey;
+  color: black;
+}
+
+.bg-dark-gray {
+  background-color: rgb(100, 100, 100);
+}
